@@ -1,25 +1,35 @@
 <div align="center">
 
-# Cześć, jestem Jędrzej 👋
+# Cześć, jestem Jędrek 👋
 
-**From Poland 🇵🇱**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FFD166&center=true&vCenter=true&width=520&lines=Vibecoder+z+Podhala+%F0%9F%8F%94%EF%B8%8F;Ja+mam+pomys%C5%82%2C+AI+pisze+kod%2C+razem+dowozimy;G%C3%B3ry+%C2%B7+rower+%C2%B7+narty" alt="Vibecoder z Podhala" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Strony+internetowe+z+pomoc%C4%85+AI;Pomys%C5%82+%E2%86%92+gotowy+projekt;Zakopane+i+Tatry+%F0%9F%8F%94%EF%B8%8F" alt="Typing SVG" />
+<a href="https://www.instagram.com/realjedrekpawlowski/"><img src="https://img.shields.io/badge/Instagram-@realjedrekpawlowski-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@realjedrekpawlowski"><img src="https://img.shields.io/badge/TikTok-@realjedrekpawlowski-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 
 </div>
 
 ---
 
-## 🧑‍💻 O mnie
+## 🎧 Kim jestem
 
-- 🎓 Student **Akademii Nauk Stosowanych w Nowym Targu (ANS NT)**
-- 🤖 Pracuję z **AI (Claude)**: ja wymyślam, co ma powstać, i prowadzę projekt, a kod piszemy razem
-- 🌐 Zrobiłem stronę **[Willa Storczyk Zakopane](https://storczykzakopane.pl)** – noclegi i blog o Zakopanem i Tatrach
-- 🌐 Zrobiłem stronę **Pawłowski**
-- 🏔️ Tworzę **[Inquisitor Tatrorum](https://github.com/Jedrek11/Inquisitor-Tatrorum)** – interaktywną mapę 3D do nauki topografii Tatr (przygotowanie do egzaminu na przewodnika górskiego)
+Jestem **vibecoderem**. Nie piszę kodu linijka po linijce: wymyślam, co ma powstać, opisuję to, testuję i poprawiam, a kod piszę razem z **AI (Claude)**. Tak powstają moje strony i aplikacje.
 
-## 📈 Statystyki GitHub
+- 🎓 Studiuję **Rachunkowość i Analitykę Ekonomiczną** (II stopień) na **ANS w Nowym Targu**; wcześniej skończyłem tu **Informatykę ekonomiczną** (inż.)
+- 🏛️ W **samorządzie studenckim** od 2023: współtworzyłem Dzień Studenta 2025 i 2026, Strefę Studenta, bluzy uczelniane i Discord ANS-NT
+- ⛰️ Po zajęciach jestem w górach: **szlaki, rower, narty**
 
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jedrek11&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+## 🚀 Co zvibecodowałem
+
+| | Projekt | O co chodzi |
+|---|---|---|
+| 🗳️ | **[pawlowski2026.pl](https://pawlowski2026.pl)** | Strona mojej kampanii do samorządu: odliczanie, przypomnienia w kalendarzu i ukryty sejf z zagadkami |
+| 🏡 | **[storczykzakopane.pl](https://storczykzakopane.pl)** | Willa Storczyk w Zakopanem: noclegi i blog o Zakopanem i Tatrach |
+| 🗺️ | **[Inquisitor Tatrorum](https://github.com/Jedrek11/Inquisitor-Tatrorum)** | Interaktywna mapa 3D Tatr do nauki przed egzaminem na przewodnika górskiego |
+| 🏔️ | **Ten profil** | Grań poniżej buduje się sama z moich commitów |
+
+## 🏔️ Grań kontrybucji
+
+Każdy szczyt to jeden tydzień z ostatniego roku: im więcej pracy, tym wyższa góra. Turysta z czołówką przechodzi całą grań, a na najwyższym szczycie stoi flaga.
+
+<img src="https://raw.githubusercontent.com/Jedrek11/Jedrek11/output/gran.svg" alt="Grań kontrybucji" width="100%" />
