@@ -16,7 +16,7 @@
 Jestem **vibecoderem**. Nie piszę kodu linijka po linijce: wymyślam, co ma powstać, opisuję to, testuję i poprawiam, a kod piszę razem z **AI (Claude)**. Tak powstają moje strony i aplikacje.
 
 - 🎓 Studiuję **Rachunkowość i Analitykę Ekonomiczną** (II stopień) na **ANS w Nowym Targu**; wcześniej skończyłem tu **Informatykę ekonomiczną** (inż.)
-- 🏛️ W **samorządzie studenckim** od 2023: współtworzyłem Dzień Studenta 2025 i 2026, Strefę Studenta, bluzy uczelniane i Discord ANS-NT
+- 🏛️ W **samorządzie studenckim**: współtworzyłem Dzień Studenta 2025 i 2026 oraz Discord ANS-NT
 - ⛰️ Po zajęciach jestem w górach: **szlaki, rower, narty**
 
 ## 🚀 Co zvibecodowałem
