@@ -30,11 +30,3 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jedrek11&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jedrek11&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
-
-## 🐍 Moje kontrybucje
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jedrek11/Jedrek11/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jedrek11/Jedrek11/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Jedrek11/Jedrek11/output/github-snake.svg" />
-</picture>
