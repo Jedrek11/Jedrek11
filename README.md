@@ -2,7 +2,7 @@
 
 # Cześć, jestem Jędrek 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FFD166&center=true&vCenter=true&width=520&lines=Vibecoder+z+Podhala+%F0%9F%8F%94%EF%B8%8F;Ja+mam+pomys%C5%82%2C+AI+pisze+kod%2C+razem+dowozimy;G%C3%B3ry+%C2%B7+rower+%C2%B7+narty" alt="Vibecoder z Podhala" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FFD166&center=true&vCenter=true&width=520&lines=Vibecoder+z+Podhala+%F0%9F%8F%94%EF%B8%8F;Per+aspera+ad+astra+%E2%9C%A8;G%C3%B3ry+%C2%B7+rower+%C2%B7+narty" alt="Vibecoder z Podhala" />
 
 <a href="https://www.instagram.com/realjedrekpawlowski/"><img src="https://img.shields.io/badge/Instagram-@realjedrekpawlowski-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://www.tiktok.com/@realjedrekpawlowski"><img src="https://img.shields.io/badge/TikTok-@realjedrekpawlowski-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
