@@ -23,9 +23,9 @@ Jestem **vibecoderem** z **Zakopanego** 🏔️. Zaczynam od pomysłu, nie od ko
 
 | | Projekt | O co chodzi |
 |---|---|---|
-| 🗳️ | **[pawlowski2026.pl](https://pawlowski2026.pl)** | Strona mojej kampanii do samorządu: odliczanie, przypomnienia w kalendarzu i ukryty sejf z zagadkami |
 | 🏡 | **[storczykzakopane.pl](https://storczykzakopane.pl)** | Willa Storczyk w Zakopanem: noclegi i blog o Zakopanem i Tatrach |
 | 🗺️ | **[Inquisitor Tatrorum](https://github.com/Jedrek11/Inquisitor-Tatrorum)** | Interaktywna mapa 3D Tatr do nauki przed egzaminem na przewodnika górskiego |
+| 🗳️ | **[pawlowski2026.pl](https://pawlowski2026.pl)** | Strona mojej kampanii do samorządu: odliczanie, przypomnienia w kalendarzu i ukryty sejf z zagadkami |
 | 🏔️ | **Ten profil** | Grań poniżej buduje się sama z moich commitów |
 
 ## 🏔️ Grań kontrybucji
