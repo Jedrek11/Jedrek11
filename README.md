@@ -16,7 +16,7 @@
 Jestem **vibecoderem** z **Zakopanego** 🏔️. Zaczynam od pomysłu, nie od kodu: wymyślam, opisuję, testuję i szlifuję, a kod powstaje razem z **AI (Claude)**. Mieszkam pod Tatrami, więc góry często trafiają też do moich projektów.
 
 - 🎓 Studiuję **Rachunkowość i Analitykę Ekonomiczną** (II stopień) na **ANS w Nowym Targu**; wcześniej skończyłem tu **Informatykę ekonomiczną** (inż.)
-- 🏛️ W **samorządzie studenckim**: współtworzyłem Dzień Studenta 2025 i 2026 oraz Discord ANS-NT
+- 💻 Ukończyłem **ZSHT Zakopane** i mam tytuł **technika informatyka**
 - ⛰️ Po zajęciach jestem w górach: **szlaki, rower, narty**
 
 ## 🚀 Co zvibecodowałem
