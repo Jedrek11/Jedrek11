@@ -22,7 +22,7 @@ Jestem **vibecoderem** z **Zakopanego** 🏔️. Zaczynam od pomysłu, nie od ko
 |---|---|---|
 | 🏡 | **[storczykzakopane.pl](https://storczykzakopane.pl)** | Willa Storczyk w Zakopanem: noclegi i blog o Zakopanem i Tatrach |
 | 🗺️ | **[Inquisitor Tatrorum](https://github.com/Jedrek11/Inquisitor-Tatrorum)** | Interaktywna mapa 3D Tatr do nauki przed egzaminem na przewodnika górskiego |
-| 🌧️ | **[Pluvia Tatrensis](https://github.com/Jedrek11/Pluvia-Tatrensis)** | Mapa deszczu i śniegu dla Tatr, Polski i Słowacji: co pada teraz i co będzie za godzinę |
+| 🌧️ | **[Pluvia Tatrensis](https://pluvia.jedrekpawlowski011.workers.dev)** | Mapa deszczu i śniegu dla Tatr, Polski i Słowacji: co pada teraz i co będzie za godzinę |
 | 🏔️ | **Ten profil** | Grań poniżej buduje się sama z moich commitów |
 
 ## 🏔️ Grań kontrybucji
