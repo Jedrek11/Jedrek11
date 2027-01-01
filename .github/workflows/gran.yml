@@ -1,0 +1,48 @@
+name: Grań kontrybucji
+
+# Codziennie rysuje grań od nowa i zapisuje ją na gałęzi "output",
+# skąd bierze ją README.
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 3:17 UTC, czyli 4:17 zimą i 5:17 latem w Polsce
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/gran.py
+      - .github/workflows/gran.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gran
+
+jobs:
+  rysuj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: output
+          path: output
+
+      - name: Narysuj grań
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/gran.py "$GITHUB_REPOSITORY_OWNER" output/gran.svg
+
+      - name: Zapisz, jeśli coś się zmieniło
+        working-directory: output
+        run: |
+          git add gran.svg
+          if git diff --cached --quiet; then
+            echo "Bez zmian"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Odśwież grań"
+          git push
